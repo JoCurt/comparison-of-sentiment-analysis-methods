@@ -16,7 +16,7 @@ dataset imported via a [huggingface repository](https://huggingface.co/datasets/
 - GerVader
 
 ### Machine Learning
-
+- TF-IDF with logistic regression
 
 ## Dataset
 The data set consists of german tweets with several annotations with the most important for this project being the 
